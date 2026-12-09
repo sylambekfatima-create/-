@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инклюзивті білім беру</title>
+  <meta name="description" content="Ерекше білім беру қажеттілігі бар оқушылар мен студенттердің құқықтары, оқу мүмкіндіктері және қолдау қызметтері туралы ресурс.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-access" viewBox="0 0 24 24"><circle cx="10" cy="4" r="1.8"/><path d="M10 7.5v6h5l2.5 5M10 10.5h4.5M7.5 12.5a5 5 0 1 0 7 6.5"/></symbol>
+      <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 3.5-3 6.5a2.5 2.5 0 0 1-5 0M10 9a2 2 0 0 1 4 0"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+      <symbol id="i-braille" viewBox="0 0 24 24"><circle cx="8" cy="6" r="1.8" fill="currentColor"/><circle cx="16" cy="6" r="1.8"/><circle cx="8" cy="12" r="1.8"/><circle cx="16" cy="12" r="1.8" fill="currentColor"/><circle cx="8" cy="18" r="1.8" fill="currentColor"/><circle cx="16" cy="18" r="1.8"/></symbol>
+      <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V6a1.5 1.5 0 0 1 3 0v5m0-1V4.5a1.5 1.5 0 0 1 3 0V11m0-4.5a1.5 1.5 0 0 1 3 0V13c0 4-2 7-6 7-3 0-5-2-6-4l-2-4a1.5 1.5 0 0 1 2.5-1.5L8 14"/></symbol>
+      <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M10 4a2 2 0 1 1 4 0v1h4v4h-1a2 2 0 1 0 0 4h1v5h-5v-1a2 2 0 1 0-4 0v1H4v-5h1a2 2 0 1 0 0-4H4V5h6z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2zM6 18h13"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+      <symbol id="i-people" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 19a5.5 5.5 0 0 1 11 0M14.5 19a4.5 4.5 0 0 1 7 0"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6zM8.5 12l2.5 2.5 4.5-5"/></symbol>
+      <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4zM10 20v-5h4v5"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Негізгі мазмұнға өту</a>
+
+  <div class="a11y" role="region" aria-label="Қолжетімділік баптаулары">
+    <span class="a11y-label">Көрінуі:</span>
+    <button type="button" data-size="-1" aria-label="Қарпін кішірейту">A−</button>
+    <button type="button" data-size="0" aria-label="Қарпін бастапқы өлшемге қайтару">A</button>
+    <button type="button" data-size="1" aria-label="Қарпін үлкейту">A+</button>
+    <button type="button" id="contrast" aria-pressed="false">Жоғары контраст</button>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#top" aria-label="Инклюзивті білім беру — басты бет">
+      <span class="logo-mark" aria-hidden="true"><svg class="icon"><use href="#i-people"/></svg></span>Инклюзивті білім
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Мәзір</button>
+    <nav id="nav" class="nav" aria-label="Негізгі мәзір">
+      <a href="#about">Біз туралы</a>
+      <a href="#rights">Құқықтар</a>
+      <a href="#learning">Оқу</a>
+      <a href="#support">Қолдау</a>
+      <a href="#faq">Сұрақтар</a>
+      <a class="nav-cta" href="#contact">Байланыс</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Инклюзивті білім беру</h1>
+        <p class="lead">Ерекше білім беру қажеттілігі бар оқушылар мен студенттердің құқықтары, оқу мүмкіндіктері және қолдау қызметтері туралы ресурс.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#rights">Толығырақ білу</a>
+          <a class="btn btn-ghost" href="#contact">Сұрақ қою</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="orb orb-1"><svg class="icon"><use href="#i-people"/></svg></span>
+        <span class="orb orb-2"><svg class="icon"><use href="#i-access"/></svg></span>
+        <span class="orb orb-3"><svg class="icon"><use href="#i-hand"/></svg></span>
+        <span class="orb orb-4"><svg class="icon"><use href="#i-book"/></svg></span>
+        <span class="orb orb-5"><svg class="icon"><use href="#i-heart"/></svg></span>
+      </div>
+    </section>
+
+    <section class="symbols" aria-label="Қолжетімді орта белгілері">
+      <ul class="wrap">
+        <li><span class="ico"><svg class="icon"><use href="#i-access"/></svg></span>Қозғалыс</li>
+        <li><span class="ico"><svg class="icon"><use href="#i-eye"/></svg></span>Көру</li>
+        <li><span class="ico"><svg class="icon"><use href="#i-ear"/></svg></span>Есту</li>
+        <li><span class="ico"><svg class="icon"><use href="#i-braille"/></svg></span>Брайль</li>
+        <li><span class="ico"><svg class="icon"><use href="#i-hand"/></svg></span>Ым тілі</li>
+        <li><span class="ico"><svg class="icon"><use href="#i-puzzle"/></svg></span>Аутизм спектрі</li>
+      </ul>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap narrow">
+        <h2>Біз туралы</h2>
+        <p class="big">Инклюзивті білім беру — әр баланың, оқушы мен студенттің денсаулығына және даму ерекшеліктеріне қарамастан, құрдастарымен бірге сапалы білім алуына жағдай жасау.</p>
+        <p>Бұл ресурс ата-аналарға, оқушыларға, студенттерге және мұғалімдерге қажетті ақпаратты бір жерден табуға көмектеседі.</p>
+      </div>
+    </section>
+
+    <section class="section" id="rights">
+      <div class="wrap split">
+        <div class="split-head">
+          <h2>Құқықтарыңыз</h2>
+          <p>Әр оқушы мен студенттің білім алудағы негізгі құқықтары.</p>
+        </div>
+        <dl class="rights">
+          <div><span class="ico"><svg class="icon"><use href="#i-book"/></svg></span><dt>Білім алу құқығы</dt><dd>Әр адам өз қалауы бойынша білім беру ұйымын таңдап, оқи алады.</dd></div>
+          <div><span class="ico"><svg class="icon"><use href="#i-access"/></svg></span><dt>Тең қолжетімділік</dt><dd>Оқу орнында кедергісіз орта және қажетті жағдайлар қамтамасыз етіледі.</dd></div>
+          <div><span class="ico"><svg class="icon"><use href="#i-puzzle"/></svg></span><dt>Бейімделген оқыту</dt><dd>Жеке қажеттілікке сай бағдарламалар мен оқыту әдістері ұсынылады.</dd></div>
+          <div><span class="ico"><svg class="icon"><use href="#i-heart"/></svg></span><dt>Қолдау алу құқығы</dt><dd>Психологиялық-педагогикалық және әлеуметтік көмек көрсетіледі.</dd></div>
+          <div><span class="ico"><svg class="icon"><use href="#i-shield"/></svg></span><dt>Кемсітпеу</dt><dd>Ешкім денсаулығына немесе даму ерекшелігіне байланысты кемсітілмеуі тиіс.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section tint" id="learning">
+      <div class="wrap">
+        <h2>Оқу мүмкіндіктері</h2>
+        <div class="mosaic">
+          <article class="tile tile-wide"><span class="ico"><svg class="icon"><use href="#i-puzzle"/></svg></span><h3>Бейімделген бағдарламалар</h3><p>Оқу жоспары мен тапсырмалар оқушының қажеттілігіне қарай түзетіледі.</p></article>
+          <article class="tile"><span class="ico"><svg class="icon"><use href="#i-eye"/></svg></span><h3>Көмекші технологиялар</h3><p>Экранды оқитын бағдарламалар, ірі қаріпті материалдар, арнайы жабдықтар.</p></article>
+          <article class="tile"><span class="ico"><svg class="icon"><use href="#i-laptop"/></svg></span><h3>Қашықтан оқыту</h3><p>Үйден немесе онлайн форматта білім алу мүмкіндігі.</p></article>
+          <article class="tile"><span class="ico"><svg class="icon"><use href="#i-book"/></svg></span><h3>Жеке оқу жоспары</h3><p>Әр оқушының қарқынына сай құрылатын жоспар.</p></article>
+          <article class="tile"><span class="ico"><svg class="icon"><use href="#i-clock"/></svg></span><h3>Ұйымдастыру ыңғайлылығы</h3><p>Емтихандарда қосымша уақыт, көмекші, қолайлы формат.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="wrap">
+        <h2>Қолдау қызметтері</h2>
+        <div class="support">
+          <div class="tabs" role="tablist" aria-label="Қолдау қызметтері">
+            <button role="tab" aria-selected="true" aria-controls="panel" id="t0" data-icon="i-doc" data-title="ПМПК" data-text="Психологиялық-медициналық-педагогикалық консультация баланың даму ерекшелігін анықтап, оқыту бойынша ұсыныстар береді."><svg class="icon"><use href="#i-doc"/></svg>ПМПК</button>
+            <button role="tab" aria-selected="false" aria-controls="panel" id="t1" data-icon="i-heart" data-title="Психолог" data-text="Эмоциялық және әлеуметтік бейімделуге көмектеседі."><svg class="icon"><use href="#i-heart"/></svg>Психолог</button>
+            <button role="tab" aria-selected="false" aria-controls="panel" id="t2" data-icon="i-chat" data-title="Логопед және дефектолог" data-text="Сөйлеу мен даму ерекшеліктерін түзетуге көмектеседі."><svg class="icon"><use href="#i-chat"/></svg>Логопед және дефектолог</button>
+            <button role="tab" aria-selected="false" aria-controls="panel" id="t3" data-icon="i-user" data-title="Тьютор / көмекші мұғалім" data-text="Сабақ барысында оқушыны қолдайды."><svg class="icon"><use href="#i-user"/></svg>Тьютор</button>
+            <button role="tab" aria-selected="false" aria-controls="panel" id="t4" data-icon="i-home" data-title="Әлеуметтік педагог" data-text="Отбасы мен оқу орнының арасындағы байланысты нығайтады."><svg class="icon"><use href="#i-home"/></svg>Әлеуметтік педагог</button>
+          </div>
+          <div class="panel" id="panel" role="tabpanel" aria-labelledby="t0" aria-live="polite">
+            <span class="ico ico-lg"><svg class="icon"><use id="panel-ico" href="#i-doc"/></svg></span>
+            <h3 id="panel-title">ПМПК</h3>
+            <p id="panel-text">Психологиялық-медициналық-педагогикалық консультация баланың даму ерекшелігін анықтап, оқыту бойынша ұсыныстар береді.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="faq">
+      <div class="wrap narrow">
+        <h2>Жиі қойылатын сұрақтар</h2>
+        <details>
+          <summary>Баланы жалпы мектепке қабылдауға бола ма?</summary>
+          <p>Иә, ерекше қажеттілігі бар бала қалауы бойынша жалпы білім беретін мектепте оқи алады, ол үшін қажетті жағдайлар жасалуы тиіс.</p>
+        </details>
+        <details>
+          <summary>Қолдау алу үшін қайда жүгіну керек?</summary>
+          <p>Алдымен оқу орнының әкімшілігіне немесе ПМПК-ға хабарласуға болады.</p>
+        </details>
+        <details>
+          <summary>Студенттерге де арнайы қолдау бар ма?</summary>
+          <p>Иә, колледждер мен университеттер де қолжетімді орта мен қосымша көмек ұсынуға тиіс.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap split">
+        <div class="split-head">
+          <h2>Байланыс</h2>
+          <p>Сұрағыңыз бар ма? Бізге жазыңыз.</p>
+          <ul class="contacts">
+            <li><strong>Электрондық пошта:</strong> <a href="mailto:info@example.kz">info@example.kz</a></li>
+            <li><strong>Телефон:</strong> <a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+            <li><strong>Мекенжай:</strong> Астана қ.</li>
+          </ul>
+        </div>
+        <form id="form" novalidate>
+          <label for="name">Аты-жөніңіз</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <p class="err" data-for="name" hidden>Аты-жөніңізді жазыңыз.</p>
+
+          <label for="email">Электрондық пошта</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="err" data-for="email" hidden>Дұрыс электрондық пошта мекенжайын жазыңыз.</p>
+
+          <label for="msg">Хабарлама</label>
+          <textarea id="msg" name="msg" rows="4" required></textarea>
+          <p class="err" data-for="msg" hidden>Хабарламаңызды жазыңыз.</p>
+
+          <button class="btn btn-primary" type="submit">Жіберу</button>
+          <p class="ok" id="ok" role="status" hidden>Рақмет! Хабарламаңыз жіберілді.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Инклюзивті білім беру ресурсы. Барлық құқықтар қорғалған.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
